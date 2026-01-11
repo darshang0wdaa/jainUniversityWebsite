@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- ===== Basic Meta Tags ===== -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jain University - Events</title>
+
+    <!-- ===== Bootstrap CSS (NO JS USED) ===== -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- ===== External Custom CSS ===== -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- ===== External JavaScript ===== -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/script.js"></script>
+</head>
+<body>
+
+    <!-- ================= NAVIGATION BAR START ================= -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand" href="index.html"><img src="assets/logo.jpg" alt="logo"></a>
+
+            <ul class="navbar-nav ms-auto flex-row gap-3">
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="about.html">About</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link active" href="events.html">Events</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="gallery.html">Gallery</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="contact.html">Contact</a>
+                </li>
+                 <button id="themeBtn" class="btn btn-sm btn-light">🌙</button>
+            </ul>
+        </div>
+    </nav>
+    <!-- ================= NAVIGATION BAR END ================= -->
+ <div class="text-center mb-4">
+    <button class="btn btn-dark filter" data-type="all">All</button>
+    <button class="btn btn-outline-dark filter" data-type="tech">Tech</button>
+    <button class="btn btn-outline-dark filter" data-type="culture">Culture</button>
+    <button class="btn btn-outline-dark filter" data-type="sports">Sports</button>
+</div>
+
+    <!-- ================= EVENTS SECTION START ================= -->
+    <section class="container my-5 ">
+        <h2 class="text-center mb-5">University Events</h2>
+
+        <div class="row g-4">
+
+            <!-- Event Card 1 -->
+            <div class="col-md-4 event tech fade">
+                <div class="card h-100">
+                    <img src="assets/gallery2.jpg" class="card-img-top" alt="Technical Fest">
+                    <div class="card-body">
+                        <h5 class="card-title">Technical Fest</h5>
+                        <p class="card-text">
+                            A platform for students to showcase technical skills, innovation,
+                            and creativity through competitions and workshops.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Event Card 2 -->
+            <div class="col-md-4 event culture fade">
+                <div class="card h-100">
+                    <img src="assets/culture.jpg" class="card-img-top" alt="Cultural Fest">
+                    <div class="card-body">
+                        <h5 class="card-title">Cultural Fest</h5>
+                        <p class="card-text">
+                            A vibrant celebration of music, dance, art, and culture involving
+                            students from various departments.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Event Card 3 -->
+            <div class="col-md-4 event sports fade">
+                <div class="card h-100">
+                    <img src="assets/sports.jpg" class="card-img-top" alt="Sports Meet">
+                    <div class="card-body">
+                        <h5 class="card-title">Annual Sports Meet</h5>
+                        <p class="card-text">
+                            Encouraging physical fitness and teamwork through various indoor
+                            and outdoor sports events.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+    <!-- ================= EVENTS SECTION END ================= -->
+
+    <!-- ================= FOOTER START ================= -->
+    <footer class="bg-dark text-white text-center py-3">
+        <p class="mb-0">
+            © 2025 Jain University | All Rights Reserved
+        </p>
+    </footer>
+    <!-- ================= FOOTER END ================= -->
+
+</body>
+</html>

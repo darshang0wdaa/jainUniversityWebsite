@@ -1,0 +1,191 @@
+/* ================= GLOBAL STYLES ================= */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f6f9;   /* Light background for all pages */
+    margin: 0;
+    padding: 0;
+}
+
+/* ================= HERO SECTION ================= */
+.hero-section {
+    background-color: #1e3a8a;  /* Dark blue for hero */
+    padding: 80px 0;
+}
+
+/* ================= HERO IMAGE ================= */
+.hero-img {
+    max-height: 300px;
+}
+
+/* ================= CONTENT SECTIONS ================= */
+section {
+    background-color: #ffffff;  /* White content sections */
+    padding: 40px 20px;
+    border-radius: 6px;
+}
+
+/* ================= NAVBAR ================= */
+.navbar {
+    margin-bottom: 20px;
+}
+
+/* ================= FOOTER ================= */
+footer {
+    margin-top: 40px;
+}
+/* ================= HOVER EFFECTS ================= */
+
+/* Navbar link hover */
+.navbar .nav-link:hover {
+    color: #facc15;            /* Gold color on hover */
+    text-decoration: underline;
+}
+
+/* Card hover effect (Events page) */
+.card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* Gallery image hover effect */
+section img {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+section img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3);
+}
+
+/* Button hover effect */
+.btn {
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.btn:hover {
+    background-color: #1e3a8a;
+    transform: scale(1.05);
+}
+
+/* Footer text hover */
+footer p:hover {
+    color: #facc15;
+}
+/* ================= NAVBAR TEXT SIZE ================= */
+
+
+
+/* Increase navbar link size (Home, About, etc.) */
+.navbar .nav-link {
+    font-size: 1.3rem;   /* Increase menu item size */
+    font-weight: 500;
+}
+
+img {
+    transition: transform 0.4s ease;
+}
+
+img:hover {
+    transform: scale(1.05);
+}
+
+.fade {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.6s ease;
+}
+
+.fade.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+.dark {
+    background-color: #121212;
+    color: white;
+}
+
+/* Dark mode: ensure content sections contrast with page background */
+.dark section {
+    background-color: #1b1b1b;
+    color: #e5e5e5;
+}
+
+/* ================ SLIDER ================ */
+.slider {
+    position: relative;
+    overflow: hidden;
+    max-width: 900px;
+    margin: 0 auto 2rem auto;
+    border-radius: 8px;
+}
+
+.slider .slides {
+    display: flex;
+    transition: transform 0.6s ease;
+    will-change: transform;
+}
+
+.slider .slide {
+    min-width: 100%;
+    flex: 0 0 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #fff;
+}
+
+.slider .slide img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.slider-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(0,0,0,0.5);
+    color: #fff;
+    border: none;
+    padding: 0.6rem 0.9rem;
+    font-size: 1.6rem;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+.slider-btn.prev { left: 12px; }
+.slider-btn.next { right: 12px; }
+
+.slider-btn:focus { outline: 2px solid #facc15; }
+
+.indicators {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    bottom: 12px;
+    display: flex;
+    gap: 8px;
+}
+
+.indicators .dot {
+    width: 10px;
+    height: 10px;
+    background: rgba(255,255,255,0.6);
+    border-radius: 50%;
+    border: none;
+    cursor: pointer;
+}
+
+.indicators .dot.active {
+    background: #facc15;
+}
+
+/* Dark mode tweaks */
+.dark .slider .slide { background: #121212; }
+.dark .slider-btn { background: rgba(255,255,255,0.08); color: #fff; }
+.dark .indicators .dot { background: rgba(255,255,255,0.25); }
+.dark .indicators .dot.active { background: #facc15; }

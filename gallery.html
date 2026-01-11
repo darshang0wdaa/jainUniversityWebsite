@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- ===== Basic Meta Tags ===== -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jain University - Gallery</title>
+
+    <!-- ===== Bootstrap CSS  ===== -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- ===== External Custom CSS ===== -->
+    <link rel="stylesheet" href="css/style.css">
+    <!-- ===== External JavaScript ===== -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/script.js"></script>
+</head>
+<body>
+
+    <!-- ================= NAVIGATION BAR START ================= -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand" href="index.html"><img src="assets/logo.jpg" alt="logo"></a>
+
+            <ul class="navbar-nav ms-auto flex-row gap-3">
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="about.html">About</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="events.html">Events</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link active" href="gallery.html">Gallery</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="contact.html">Contact</a>
+                </li>
+                 <button id="themeBtn" class="btn btn-sm btn-light">🌙</button>
+            </ul>
+        </div>
+    </nav>
+    <!-- ================= NAVIGATION BAR END ================= -->
+
+    <!-- ================= GALLERY SECTION START ================= -->
+    <section class="container my-5">
+        <h2 class="text-center mb-5">Campus Gallery</h2>
+
+        <!-- Image Slider -->
+        <div class="slider">
+            <div class="slides">
+                <div class="slide active"><img src="assets/gallery3.jpg" alt="Campus View" class="img-fluid rounded"></div>
+                <div class="slide"><img src="assets/gg2.jpg" alt="Library" class="img-fluid rounded"></div>
+                <div class="slide"><img src="assets/gg3.jpg" alt="Classroom" class="img-fluid rounded"></div>
+                <div class="slide"><img src="assets/gallery4.jpg" alt="Sports Ground" class="img-fluid rounded"></div>
+                <div class="slide"><img src="assets/gg4.jpg" alt="Auditorium" class="img-fluid rounded"></div>
+                <div class="slide"><img src="assets/gg7.jpg" alt="Campus Event" class="img-fluid rounded"></div>
+            </div>
+            <button class="slider-btn prev" aria-label="Previous slide">‹</button>
+            <button class="slider-btn next" aria-label="Next slide">›</button>
+            <div class="indicators" aria-hidden="false"></div>
+        </div>
+
+        <div class="row g-4">
+
+            <!-- Gallery Image 1 -->
+            <div class="col-md-4 col-sm-6">
+                <img src="assets/gallery3.jpg" 
+                     alt="Campus View" 
+                     class="img-fluid rounded">
+            </div>
+
+            <!-- Gallery Image 2 -->
+            <div class="col-md-4 col-sm-6">
+                <img src="assets/gg2.jpg" 
+                     alt="Library" 
+                     class="img-fluid rounded">
+            </div>
+
+            <!-- Gallery Image 3 -->
+            <div class="col-md-4 col-sm-6">
+                <img src="assets/gg3.jpg" 
+                     alt="Classroom" 
+                     class="img-fluid rounded">
+            </div>
+
+            <!-- Gallery Image 4 -->
+            <div class="col-md-4 col-sm-6">
+                <img src="assets/gallery4.jpg" 
+                     alt="Sports Ground" 
+                     class="img-fluid rounded">
+            </div>
+
+            <!-- Gallery Image 5 -->
+            <div class="col-md-4 col-sm-6">
+                <img src="assets/gg4.jpg" 
+                     alt="Auditorium" 
+                     class="img-fluid rounded">
+            </div>
+
+            <!-- Gallery Image 6 -->
+            <div class="col-md-4 col-sm-6">
+                <img src="assets/gg7.jpg" 
+                     alt="Campus Event" 
+                     class="img-fluid rounded">
+            </div>
+
+        </div>
+    </section>
+    <!-- ================= GALLERY SECTION END ================= -->
+
+    <!-- ================= FOOTER START ================= -->
+    <footer class="bg-dark text-white text-center py-3">
+        <p class="mb-0">
+            © 2025 Jain University | All Rights Reserved
+        </p>
+    </footer>
+    <!-- ================= FOOTER END ================= -->
+
+</body>
+</html>
